@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Decoreventos Tommy — Decoraciones de Fiestas y Eventos Inolvidables</title>
+  <meta name="description" content="Decoraciones de fiestas con colores vibrantes: arcos de globos orgánicos, mesas de dulces, piñatas y montajes para cumpleaños, baby showers, XV años y bodas. Cotiza por WhatsApp." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Definición de íconos SVG reutilizables -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="icon-whatsapp" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.01c-.24.68-1.42 1.3-1.96 1.38-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.28-5.06-4.48-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.24.59.84 2.05.91 2.2.07.15.12.33.02.53-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.38 1.47.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.39-.25.67-.15.27.1 1.73.81 2.02.96.3.15.49.22.57.35.07.13.07.73-.17 1.41z"/>
+    </symbol>
+    <symbol id="icon-star" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12 2.5l2.93 5.94 6.56.95-4.75 4.63 1.12 6.53L12 17.47l-5.86 3.08 1.12-6.53-4.75-4.63 6.56-.95L12 2.5z"/>
+    </symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 6L9 17l-5-5"/>
+    </symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+      <path d="M4 7h16M4 12h16M4 17h16"/>
+    </symbol>
+  </svg>
+
+  <!-- Header -->
+  <header class="site-header" id="inicio">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Decoreventos Tommy Inicio">
+        <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="18" cy="20" r="12" fill="#E62268"/>
+          <ellipse cx="14" cy="15" rx="3" ry="4.5" transform="rotate(-20 14 15)" fill="rgba(255,255,255,0.4)"/>
+          <circle cx="31" cy="16" r="10.5" fill="#00C2B8"/>
+          <ellipse cx="28" cy="12" rx="2.5" ry="3.8" transform="rotate(-20 28 12)" fill="rgba(255,255,255,0.4)"/>
+          <circle cx="25" cy="26" r="9" fill="#FFB703"/>
+          <path d="M18 32c0 5-2 8-1 12M31 26.5c0 6 1 11 0 16M25 35c0 3.5-1 6-1 9" stroke="#1E1533" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="8" cy="9" r="2.2" fill="#FFB703"/>
+          <circle cx="42" cy="26" r="2" fill="#E62268"/>
+          <path d="M39 7l3 3M42 7l-3 3" stroke="#FF6B2B" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span>Decoreventos <span class="highlight">Tommy</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#servicios">Ilustraciones y Servicios</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#paquetes">Paquetes</a>
+        <a href="#resenas">Reseñas</a>
+      </nav>
+
+      <div class="header-actions">
+        <a id="headerWhatsappBtn"
+           class="btn btn-whatsapp btn-sm btn-whatsapp-desktop"
+           data-wa-msg="¡Hola Decoreventos Tommy! Quiero cotizar una decoración para mi próximo evento.">
+          <svg aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+          WhatsApp
+        </a>
+        <button id="menuToggle" class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu">
+          <svg width="24" height="24" aria-hidden="true"><use href="#icon-menu"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menú móvil -->
+  <nav id="mobileMenu" class="mobile-menu" aria-label="Menú móvil">
+    <a href="#servicios">Ilustraciones y Servicios</a>
+    <a href="#como-funciona">Cómo funciona</a>
+    <a href="#paquetes">Paquetes</a>
+    <a href="#resenas">Reseñas</a>
+    <div class="mobile-cta-group">
+      <a class="btn btn-whatsapp" data-wa-msg="¡Hola Decoreventos Tommy! Quiero cotizar una decoración para mi próximo evento.">
+        <svg aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+        Ir a WhatsApp
+      </a>
+      <button type="button" class="btn btn-review" data-open-review>
+        <svg aria-hidden="true"><use href="#icon-star"/></svg>
+        Dejar una reseña
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="hero-kicker">Decoración profesional de eventos</span>
+          <h1>¡Llenamos tu fiesta de <span class="accent-magenta">color</span>, alegría y <span class="accent-turquoise">magia</span>!</h1>
+          <p class="lead">
+            Diseñamos y montamos arcos orgánicos de globos, mesas de dulces, piñatas temáticas y escenarios vibrantes para cumpleaños, baby showers, XV años y bodas.
+          </p>
+
+          <div class="hero-buttons">
+            <a id="heroWhatsappBtn"
+               class="btn btn-whatsapp btn-lg"
+               data-wa-msg="¡Hola Decoreventos Tommy! Vi su página web y me gustaría cotizar la decoración para mi fiesta.">
+              <svg aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+              Cotizar por WhatsApp
+            </a>
+            <button id="heroReviewBtn" type="button" class="btn btn-review btn-lg" data-open-review>
+              <svg aria-hidden="true"><use href="#icon-star"/></svg>
+              Dejar una reseña
+            </button>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="highlight-item">
+              <strong>+350</strong>
+              <span>Fiestas decoradas</span>
+            </div>
+            <div class="highlight-item">
+              <strong>100%</strong>
+              <span>Paletas personalizadas</span>
+            </div>
+            <div class="highlight-item">
+              <strong>Montaje</strong>
+              <span>Puntual a domicilio</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <img src="assets/hero.jpg" alt="Ilustración colorida de un arco de globos orgánico, papel picado y pastel de fiesta" />
+          </div>
+          <div class="hero-floating-tag" aria-live="polite">
+            <div class="tag-stars" aria-hidden="true">★★★★★</div>
+            <div class="tag-text">
+              <strong>Clientes felices</strong>
+              <span id="heroRatingSummary">4.8/5 · 6 reseñas felices</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guirnalda de Papel Picado (SVG decorativo) -->
+    <div class="garland-divider" aria-hidden="true">
+      <svg viewBox="0 0 1200 72" preserveAspectRatio="none">
+        <path d="M0 10 Q300 44 600 14 T1200 12" fill="none" stroke="#1E1533" stroke-width="2.2"/>
+        <!-- Banderines vibrantes -->
+        <polygon points="35,14 95,21 88,58 65,49 42,58" fill="#E62268"/>
+        <circle cx="65" cy="34" r="5" fill="#FFFDF7"/>
+        <polygon points="120,23 182,29 175,64 151,55 127,64" fill="#FFB703"/>
+        <circle cx="151" cy="41" r="5" fill="#FFFDF7"/>
+        <polygon points="210,30 272,34 265,68 241,60 217,68" fill="#00C2B8"/>
+        <circle cx="241" cy="46" r="5" fill="#FFFDF7"/>
+        <polygon points="300,32 362,31 355,66 331,57 307,66" fill="#FF6B2B"/>
+        <circle cx="331" cy="45" r="5" fill="#FFFDF7"/>
+        <polygon points="390,29 452,24 445,60 421,51 397,60" fill="#E62268"/>
+        <circle cx="421" cy="39" r="5" fill="#FFFDF7"/>
+        <polygon points="480,22 542,16 535,52 511,43 487,52" fill="#00C2B8"/>
+        <circle cx="511" cy="31" r="5" fill="#FFFDF7"/>
+        <polygon points="575,15 637,16 630,52 606,43 582,52" fill="#FFB703"/>
+        <circle cx="606" cy="31" r="5" fill="#FFFDF7"/>
+        <polygon points="668,18 730,24 723,60 699,51 675,60" fill="#FF6B2B"/>
+        <circle cx="699" cy="36" r="5" fill="#FFFDF7"/>
+        <polygon points="758,26 820,31 813,66 789,57 765,66" fill="#E62268"/>
+        <circle cx="789" cy="43" r="5" fill="#FFFDF7"/>
+        <polygon points="848,31 910,32 903,67 879,58 855,67" fill="#00C2B8"/>
+        <circle cx="879" cy="46" r="5" fill="#FFFDF7"/>
+        <polygon points="938,30 1000,26 993,61 969,52 945,61" fill="#FFB703"/>
+        <circle cx="969" cy="41" r="5" fill="#FFFDF7"/>
+        <polygon points="1028,23 1090,17 1083,53 1059,44 1035,53" fill="#FF6B2B"/>
+        <circle cx="1059" cy="32" r="5" fill="#FFFDF7"/>
+        <polygon points="1115,15 1175,13 1168,49 1145,40 1122,49" fill="#E62268"/>
+        <circle cx="1145" cy="28" r="5" fill="#FFFDF7"/>
+      </svg>
+    </div>
+
+    <!-- Sección de Ilustraciones y Servicios -->
+    <section class="section section-soft" id="servicios">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Nuestras creaciones</span>
+          <h2>Ilustraciones de nuestras decoraciones favoritas</h2>
+          <p>Cada montaje se diseña con colores llamativos, materiales duraderos y el estilo único de tu celebración.</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Servicio 1 -->
+          <article class="service-card">
+            <div class="service-media">
+              <img src="assets/arcos.jpg" alt="Ilustración de arco de globos orgánicos en magenta, turquesa, amarillo y dorado con mampara arqueada" loading="lazy" />
+              <span class="service-tag tag-magenta">Más pedido</span>
+            </div>
+            <div class="service-body">
+              <h3>Arcos y Guirnaldas de Globos</h3>
+              <p>Instalaciones orgánicas con globos de látex y metálicos en combinaciones vibrantes, acompañadas de mamparas y cilindros listos para tus fotos.</p>
+              <div class="service-footer">
+                <div class="service-price">
+                  <small>Desde</small>
+                  $1,850 MXN
+                </div>
+                <a class="btn btn-whatsapp btn-sm"
+                   data-wa-msg="¡Hola! Me interesa cotizar un Arco o Guirnalda de Globos para mi evento.">
+                  <svg aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+                  Cotizar
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Servicio 2 -->
+          <article class="service-card">
+            <div class="service-media">
+              <img src="assets/mesa.jpg" alt="Ilustración de mesa de dulces y postres decorada con pastel, cupcakes, rosetones y guirnaldas" loading="lazy" />
+              <span class="service-tag tag-tangerine">Súper visual</span>
+            </div>
+            <div class="service-body">
+              <h3>Mesas de Dulces y Postres</h3>
+              <p>Estilismo completo con bases de colores, tarros decorativos, mantelería a rayas, abanicos de papel y un montaje irresistible para tus invitados.</p>
+              <div class="service-footer">
+                <div class="service-price">
+                  <small>Desde</small>
+                  $2,600 MXN
+                </div>
+                <a class="btn btn-whatsapp btn-sm"
+                   data-wa-msg="¡Hola! Me interesa cotizar una Mesa de Dulces y Postres decorada.">
+                  <svg aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+                  Cotizar
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Servicio 3 -->
+          <article class="service-card">
+            <div class="service-media">
+              <img src="assets/pinata.jpg" alt="Ilustración festiva de piñata de estrella colorida, banderines, gorros de fiesta, confeti y regalos" loading="lazy" />
+              <span class="service-tag tag-turquoise">Favorito infantil</span>
+            </div>
+            <div class="service-body">
+              <h3>Fiestas Temáticas y Piñatas</h3>
+              <p>Escenarios llenos de energía con piñatas artesanales de estrella, pompones, banderines, sombreritos y centros de mesa pensados para sorprender.</p>
+              <div class="service-footer">
+                <div class="service-price">
+                  <small>Desde</small>
+                  $2,200 MXN
+                </div>
+                <a class="btn btn-whatsapp btn-sm"
+                   data-wa-msg="¡Hola! Me gustaría cotizar una decoración temática con piñata y banderines.">
+                  <svg aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+                  Cotizar
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Servicio 4 -->
+          <article class="service-card">
+            <div class="service-media">
+              <img src="assets/elegantes.jpg" alt="Ilustración de aro dorado decorado con globos coral y turquesa, flores tropicales y luces cálidas" loading="lazy" />
+              <span class="service-tag tag-plum">XV años y Bodas</span>
+            </div>
+            <div class="service-body">
+              <h3>Aros Florales y Luces Cálidas</h3>
+              <p>Estructuras circulares doradas combinadas con flores tropicales, follaje fresco, globos estrella y series de luces cálidas para celebraciones de noche o jardín.</p>
+              <div class="service-footer">
+                <div class="service-price">
+                  <small>Desde</small>
+                  $3,400 MXN
+                </div>
+                <a class="btn btn-whatsapp btn-sm"
+                   data-wa-msg="¡Hola! Quiero cotizar un Aro Floral con luces cálidas para una celebración especial.">
+                  <svg aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+                  Cotizar
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cómo funciona -->
+    <section class="section" id="como-funciona">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Sin estrés</span>
+          <h2>Tu fiesta lista en 3 pasos sencillos</h2>
+          <p>Nos encargamos de todo para que tú solo te preocupes por disfrutar y tomar las mejores fotos.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card step-1">
+            <div class="step-num">1</div>
+            <h3>Cuéntanos tu idea</h3>
+            <p>Escríbenos por WhatsApp con la fecha, el tipo de celebración y los colores que te encantan.</p>
+          </div>
+          <div class="step-card step-2">
+            <div class="step-num">2</div>
+            <h3>Diseñamos tu propuesta</h3>
+            <p>Te enviamos un boceto de paleta, paquete ideal y presupuesto claro en menos de 2 horas.</p>
+          </div>
+          <div class="step-card step-3">
+            <div class="step-num">3</div>
+            <h3>Montamos y ¡a celebrar!</h3>
+            <p>Llegamos puntuales a tu casa o salón, instalamos cada detalle y dejamos todo impecable.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Paquetes -->
+    <section class="section section-soft" id="paquetes">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Paquetes claros</span>
+          <h2>Elige el nivel de magia para tu evento</h2>
+          <p>Todos nuestros paquetes se adaptan a tu temática y paleta de colores sin costo adicional.</p>
+        </div>
+
+        <div class="packages-grid">
+          <!-- Básico -->
+          <div class="package-card">
+            <h3>Chispa Básica</h3>
+            <p class="package-desc">Perfecto para reuniones en casa y cumpleaños íntimos.</p>
+            <div class="package-price">$1,850 <span>MXN</span></div>
+            <ul class="package-list">
+              <li><svg aria-hidden="true"><use href="#icon-check"/></svg> Arco orgánico de globos (2.2 m)</li>
+              <li><svg aria-hidden="true"><use href="#icon-check"/></svg> 3 colores a elegir + toque metálico</li>
+              <li><svg aria-hidden="true"><use href="#icon-check"/></svg> Mampara decorativa sencilla</li>
+              <li><svg aria-hidden="true"><use href="#icon-check"/></svg> Montaje y desmontaje incluido</li>
+            </ul>
+            <a class="btn btn-outline"
+               data-wa-msg="¡Hola! Me interesa reservar el paquete Chispa Básica ($1,850 MXN).">
+              <svg aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+              Elegir Chispa Básica
+            </a>
+          </div>
+
+          <!-- Destacado -->
+          <div class="package-card package-featured">
+            <span class="popular-badge">¡El más popular!</span>
+            <h3>Fiesta Total</h3>
+            <p class="package-desc">Nuestro favorito para fotos inolvidables y eventos llenos de color.</p>
+            <div class="package-price">$3,250 <span>MXN</span></div>
+            <ul class="package-list">
+              <li><svg aria-hidden="true"><use href="#icon-check"/></svg> Arco orgánico XL de globos (3.2 m)</li>
+              <li><svg aria-hidden="true"><use href="#icon-check"/></svg> Mampara doble + 3 cilindros de exhibición</li>
+              <li><svg aria-hidden="true"><use href="#icon-check"/></svg> Letrero personalizado o papel picado</li>
+              <li><svg aria-hidden="true"><use href="#icon-check"/></svg> Montaje de mesa de pastel con bases</li>
+              <li><svg aria-hidden="true"><use href="#icon-check"/></svg> Rosetones y acentos temáticos</li>
+            </ul>
+            <a class="btn btn-white"
+               data-wa-msg="¡Hola! Me encantó el paquete Fiesta Total ($3,250 MXN). ¿Tienen fecha disponible?">
+              <svg aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+              Reservar Fiesta Total
+            </a>
+          </div>
+
+          <!-- Premium -->
+          <div class="package-card">
+            <h3>Gran Celebración</h3>
+            <p class="package-desc">Producción completa para XV años, bodas y fiestas grandes.</p>
+            <div class="package-price">$5,400 <span>MXN</span></div>
+            <ul class="package-list">
+              <li><svg aria-hidden="true"><use href="#icon-check"/></svg> Aro dorado con flores y follaje fresco</li>
+              <li><svg aria-hidden="true"><use href="#icon-check"/></svg> Mesa de dulces estilizada completa</li>
+              <li><svg aria-hidden="true"><use href="#icon-check"/></svg> Series de luces cálidas y globos helio</li>
+              <li><svg aria-hidden="true"><use href="#icon-check"/></svg> Centros de mesa para hasta 8 mesas</li>
+            </ul>
+            <a class="btn btn-outline"
+               data-wa-msg="¡Hola! Quisiera más información sobre el paquete Gran Celebración ($5,400 MXN).">
+              <svg aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+              Cotizar Gran Celebración
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reseñas -->
+    <section class="section" id="resenas">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Opiniones reales</span>
+          <h2>Lo que dicen nuestros clientes</h2>
+          <p>¿Ya celebraste con nosotros? Cuéntanos cómo te fue y ayuda a que más familias llenen su fiesta de color.</p>
+        </div>
+
+        <div class="reviews-summary">
+          <div class="rating-overview">
+            <div class="rating-score" id="avgScore">4.8</div>
+            <div class="rating-meta">
+              <div class="stars-row" id="avgStars" aria-hidden="true">★★★★★</div>
+              <span id="reviewCount">Basado en 6 reseñas de clientes</span>
+            </div>
+          </div>
+          <button id="sectionReviewBtn" type="button" class="btn btn-review btn-lg" data-open-review>
+            <svg aria-hidden="true"><use href="#icon-star"/></svg>
+            Escribir mi reseña
+          </button>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filtrar reseñas por tipo de evento">
+          <button type="button" class="filter-pill active" data-filter="Todos">Todos</button>
+          <button type="button" class="filter-pill" data-filter="Cumpleaños">Cumpleaños</button>
+          <button type="button" class="filter-pill" data-filter="Infantil">Infantil</button>
+          <button type="button" class="filter-pill" data-filter="Baby Shower">Baby Shower</button>
+          <button type="button" class="filter-pill" data-filter="Boda / XV">Boda / XV</button>
+        </div>
+
+        <div class="reviews-grid" id="reviewsGrid" aria-live="polite">
+          <!-- Renderizado dinámicamente desde script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Banner Final CTA -->
+    <section class="container">
+      <div class="cta-banner">
+        <div class="cta-banner-copy">
+          <h2>¿Listo para darle un toque inolvidable a tu fiesta?</h2>
+          <p>Aparta tu fecha con anticipación por WhatsApp o compártenos tu reseña si ya viviste la experiencia Decoreventos Tommy.</p>
+        </div>
+        <div class="cta-banner-actions">
+          <a class="btn btn-whatsapp btn-lg"
+             data-wa-msg="¡Hola Decoreventos Tommy! Quiero apartar una fecha para la decoración de mi fiesta.">
+            <svg aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+            Hablar por WhatsApp
+          </a>
+          <button type="button" class="btn btn-white btn-lg" data-open-review>
+            <svg aria-hidden="true"><use href="#icon-star"/></svg>
+            Dejar reseña
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#inicio" class="brand footer-brand">
+            <span>Decoreventos <span class="highlight">Tommy</span></span>
+          </a>
+          <p class="footer-copy">
+            Transformamos cualquier espacio en un escenario lleno de color, globos, papel picado y momentos que se quedan para siempre.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Explorar</h4>
+          <ul class="footer-links">
+            <li><a href="#servicios">Ilustraciones y Servicios</a></li>
+            <li><a href="#como-funciona">Cómo funciona</a></li>
+            <li><a href="#paquetes">Paquetes</a></li>
+            <li><a href="#resenas">Reseñas de clientes</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contacto rápido</h4>
+          <ul class="footer-links">
+            <li><a data-wa-msg="¡Hola Decoreventos Tommy! Me gustaría recibir información y precios.">WhatsApp: +52 55 1234 5678</a></li>
+            <li>Lun – Sáb · 9:00 a 19:00 h</li>
+            <li>Servicio a domicilio y salones</li>
+            <li><a href="#resenas" data-open-review>Escribir una reseña</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Decoreventos Tommy. Todos los derechos reservados.</span>
+        <span>Hecho con alegría y colores vibrantes.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a id="floatingWhatsappBtn"
+     class="wa-float"
+     aria-label="Chatear por WhatsApp con Decoreventos Tommy"
+     data-wa-msg="¡Hola Decoreventos Tommy! Vi su página web y quiero cotizar una decoración.">
+    <svg aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+    <span class="wa-label">¡Cotiza por WhatsApp!</span>
+  </a>
+
+  <!-- Modal interactivo para dejar reseñas -->
+  <div id="reviewModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="reviewModalTitle" aria-hidden="true">
+    <div class="modal-dialog">
+      <button id="modalClose" class="modal-close" type="button" aria-label="Cerrar ventana">&times;</button>
+      <h3 id="reviewModalTitle">¡Cuéntanos tu experiencia!</h3>
+      <p class="modal-subtitle">Tu reseña nos ayuda muchísimo y se publicará al instante en nuestra galería.</p>
+
+      <form id="reviewForm" class="review-form" novalidate>
+        <div class="field">
+          <label>Tu calificación</label>
+          <div class="star-picker" role="radiogroup" aria-label="Selecciona una calificación de 1 a 5 estrellas">
+            <button type="button" class="star-btn" data-star="1" role="radio" aria-checked="false" aria-label="1 estrella">★</button>
+            <button type="button" class="star-btn" data-star="2" role="radio" aria-checked="false" aria-label="2 estrellas">★</button>
+            <button type="button" class="star-btn" data-star="3" role="radio" aria-checked="false" aria-label="3 estrellas">★</button>
+            <button type="button" class="star-btn" data-star="4" role="radio" aria-checked="false" aria-label="4 estrellas">★</button>
+            <button type="button" class="star-btn active" data-star="5" role="radio" aria-checked="true" aria-label="5 estrellas">★</button>
+            <span id="starLabel" class="star-label">¡Mágico e inolvidable!</span>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="reviewerName">Tu nombre</label>
+          <input id="reviewerName" type="text" placeholder="Ej. Ana Martínez" maxlength="60" required />
+        </div>
+
+        <div class="field">
+          <label for="reviewEvent">Tipo de evento</label>
+          <select id="reviewEvent">
+            <option value="Cumpleaños">Cumpleaños</option>
+            <option value="Infantil">Infantil</option>
+            <option value="Baby Shower">Baby Shower</option>
+            <option value="Boda / XV">Boda / XV</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="reviewComment">Tu reseña</label>
+          <textarea id="reviewComment" placeholder="¿Qué fue lo que más te gustó de la decoración, colores o servicio?" maxlength="400" required></textarea>
+        </div>
+
+        <div id="formError" class="form-error" role="alert"></div>
+
+        <div class="modal-actions">
+          <button type="submit" class="btn btn-magenta">Publicar reseña</button>
+          <button type="button" id="shareWaReviewBtn" class="btn btn-whatsapp btn-sm">
+            <svg aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+            Enviar también por WhatsApp
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast y capa de confeti -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="confettiLayer" class="confetti-layer" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
