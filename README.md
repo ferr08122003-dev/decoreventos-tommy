@@ -1,11 +1,11 @@
 # Decoreventos Tommy
 
-Página web para **Decoreventos Tommy**, un negocio de decoraciones de fiestas con colores vibrantes, ilustraciones personalizadas, botones directos a WhatsApp y sistema interactivo de reseñas.
+Página web para **Decoreventos Tommy**, especializada en **arcos y guirnaldas de globos** con colores vibrantes, botones directos para cotizar por WhatsApp y un sistema interactivo para dejar reseñas.
 
 ## Características
 - Diseño colorido y responsivo (computadora, tablet y celular).
-- 5 ilustraciones de decoraciones de fiesta (arcos orgánicos de globos, mesas de dulces, piñatas temáticas y aros florales con luces cálidas).
-- Botones directos a **WhatsApp** con mensaje prellenado en el encabezado, portada, servicios, paquetes, banner final y botón flotante.
+- Ilustraciones de arcos y guirnaldas de globos personalizados.
+- Botones directos a **WhatsApp** para cotizar en encabezado, portada, sección de servicio, banner final, pie de página y botón flotante.
 - Botón y modal interactivo para **dejar reseñas** con calificación de 1 a 5 estrellas, filtro por evento, promedio en vivo y animación de confeti.
 
 ## Personalizar el número de WhatsApp
