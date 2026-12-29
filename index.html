@@ -25,6 +25,19 @@
     <symbol id="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
       <path d="M4 7h16M4 12h16M4 17h16"/>
     </symbol>
+    <symbol id="icon-sparkles" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12 2l1.8 5.2L19 9l-5.2 1.8L12 16l-1.8-5.2L5 9l5.2-1.8L12 2zm7 12l.9 2.6L22.5 17.5l-2.6.9L19 21l-.9-2.6-2.6-.9 2.6-.9L19 14zM5 15l.7 2 2 .7-2 .7L5 20.4l-.7-2-2-.7 2-.7L5 15z"/>
+    </symbol>
+    <symbol id="icon-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 19h16"/>
+    </symbol>
+    <symbol id="icon-shuffle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/>
+    </symbol>
+    <symbol id="icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="9" y="9" width="11" height="11" rx="2"/>
+      <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/>
+    </symbol>
   </svg>
 
   <!-- Header -->
@@ -47,6 +60,7 @@
 
       <nav class="nav-links" aria-label="Navegación principal">
         <a href="#servicios">Arcos y Guirnaldas</a>
+        <a href="#disenador-ia">Diseñador IA</a>
         <a href="#como-funciona">Cómo funciona</a>
         <a href="#resenas">Reseñas</a>
       </nav>
@@ -68,6 +82,7 @@
   <!-- Menú móvil -->
   <nav id="mobileMenu" class="mobile-menu" aria-label="Menú móvil">
     <a href="#servicios">Arcos y Guirnaldas</a>
+    <a href="#disenador-ia">Diseñador IA</a>
     <a href="#como-funciona">Cómo funciona</a>
     <a href="#resenas">Reseñas</a>
     <div class="mobile-cta-group">
@@ -99,6 +114,10 @@
                data-wa-msg="¡Hola Decoreventos Tommy! Vi su página web y me gustaría cotizar un arco o guirnalda de globos para mi fiesta.">
               <svg aria-hidden="true"><use href="#icon-whatsapp"/></svg>
               Cotizar por WhatsApp
+            </a>
+            <a id="heroAiBtn" href="#disenador-ia" class="btn btn-turquoise btn-lg">
+              <svg aria-hidden="true"><use href="#icon-sparkles"/></svg>
+              Diseñar con IA
             </a>
             <button id="heroReviewBtn" type="button" class="btn btn-review btn-lg" data-open-review>
               <svg aria-hidden="true"><use href="#icon-star"/></svg>
@@ -208,8 +227,126 @@
       </div>
     </section>
 
+    <!-- Diseñador IA de Arcos y Guirnaldas -->
+    <section class="section" id="disenador-ia">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Generador visual instantáneo</span>
+          <h2>Diseña tu arco o guirnalda con <span class="accent-magenta">IA</span></h2>
+          <p>Describe los colores, el tipo de evento y el estilo que imaginas. Creamos al instante una propuesta visual personalizada para que la descargues o nos la mandes por WhatsApp.</p>
+        </div>
+
+        <div class="ai-studio">
+          <!-- Panel de controles -->
+          <div class="ai-controls">
+            <form id="aiDesignerForm" class="ai-form" novalidate>
+              <div class="field">
+                <label for="aiPrompt">¿Cómo imaginas tu diseño?</label>
+                <textarea id="aiPrompt" rows="3" placeholder="Ej. Arco de globos en azul rey, dorado y blanco para graduación con estrellas"></textarea>
+              </div>
+
+              <div class="prompt-chips-wrap">
+                <span class="chips-label">Ideas rápidas:</span>
+                <div class="prompt-chips" role="group" aria-label="Ejemplos rápidos de diseño">
+                  <button type="button" class="prompt-chip" data-prompt="Cumpleaños tropical coral, turquesa y amarillo con estrellas">Tropical coral</button>
+                  <button type="button" class="prompt-chip" data-prompt="Baby shower rosa pastel, blanco y dorado con corazones y mampara">Baby shower rosa</button>
+                  <button type="button" class="prompt-chip" data-prompt="Graduación elegante negro, dorado y plata con estrellas metálicas">Graduación dorado</button>
+                  <button type="button" class="prompt-chip" data-prompt="Boda romántica blanco, champaña y verde salvia con mampara">Boda elegante</button>
+                  <button type="button" class="prompt-chip" data-prompt="Fiesta infantil azul cielo, rojo, amarillo y estrellas">Infantil alegre</button>
+                </div>
+              </div>
+
+              <div class="ai-options-grid">
+                <div class="field">
+                  <label for="aiStyle">Estilo</label>
+                  <select id="aiStyle">
+                    <option value="arco">Arco orgánico</option>
+                    <option value="guirnalda">Guirnalda lateral</option>
+                    <option value="mampara">Arco con mampara</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="aiSize">Volumen</label>
+                  <select id="aiSize">
+                    <option value="chico">Delicado</option>
+                    <option value="mediano" selected>Clásico</option>
+                    <option value="grande">Extra lleno (XL)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="aiBannerText">Texto opcional en la mampara</label>
+                <input id="aiBannerText" type="text" maxlength="24" placeholder='Ej. ¡Feliz Cumple Sofía!' />
+              </div>
+
+              <div class="ai-extras" role="group" aria-label="Detalles extra">
+                <label class="extra-toggle">
+                  <input type="checkbox" id="aiStars" checked />
+                  <span>Globos estrella</span>
+                </label>
+                <label class="extra-toggle">
+                  <input type="checkbox" id="aiHearts" />
+                  <span>Corazones</span>
+                </label>
+                <label class="extra-toggle">
+                  <input type="checkbox" id="aiMetallic" checked />
+                  <span>Toque metálico</span>
+                </label>
+              </div>
+
+              <div class="ai-control-buttons">
+                <button type="submit" id="aiGenerateBtn" class="btn btn-magenta btn-lg">
+                  <svg aria-hidden="true"><use href="#icon-sparkles"/></svg>
+                  Generar diseño
+                </button>
+                <button type="button" id="aiShuffleBtn" class="btn btn-outline">
+                  <svg aria-hidden="true"><use href="#icon-shuffle"/></svg>
+                  Otra variación
+                </button>
+              </div>
+              <p class="ai-honest-note">Vista previa ilustrativa generada al instante en tu navegador (sin registro ni esperas).</p>
+            </form>
+          </div>
+
+          <!-- Panel de vista previa -->
+          <div class="ai-preview-panel">
+            <div class="ai-canvas-wrap">
+              <svg id="aiPreviewSvg" viewBox="0 0 800 560" role="img" aria-label="Vista previa del diseño personalizado de globos"></svg>
+            </div>
+
+            <div class="palette-bar">
+              <span class="palette-label">Paleta detectada:</span>
+              <div id="aiPaletteSwatches" class="palette-swatches" aria-live="polite"></div>
+              <label class="add-color-btn" title="Agregar un color personalizado">
+                <input type="color" id="aiCustomColor" value="#E62268" aria-label="Agregar color personalizado" />
+                <span>+ Color</span>
+              </label>
+            </div>
+
+            <div id="aiDesignSummary" class="ai-summary" aria-live="polite"></div>
+
+            <div class="ai-actions">
+              <a id="aiWhatsappBtn" class="btn btn-whatsapp btn-lg" target="_blank" rel="noopener noreferrer">
+                <svg aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+                Cotizar este diseño
+              </a>
+              <button type="button" id="aiDownloadBtn" class="btn btn-outline">
+                <svg aria-hidden="true"><use href="#icon-download"/></svg>
+                Descargar PNG
+              </button>
+              <button type="button" id="aiCopyPromptBtn" class="btn btn-outline">
+                <svg aria-hidden="true"><use href="#icon-copy"/></svg>
+                Copiar prompt
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Cómo funciona -->
-    <section class="section" id="como-funciona">
+    <section class="section section-soft" id="como-funciona">
       <div class="container">
         <div class="section-header">
           <span class="section-kicker">Sin estrés</span>
@@ -238,7 +375,7 @@
     </section>
 
     <!-- Reseñas -->
-    <section class="section section-soft" id="resenas">
+    <section class="section" id="resenas">
       <div class="container">
         <div class="section-header">
           <span class="section-kicker">Opiniones reales</span>
@@ -312,6 +449,7 @@
           <h4>Explorar</h4>
           <ul class="footer-links">
             <li><a href="#servicios">Arcos y Guirnaldas</a></li>
+            <li><a href="#disenador-ia">Diseñador IA</a></li>
             <li><a href="#como-funciona">Cómo funciona</a></li>
             <li><a href="#resenas">Reseñas de clientes</a></li>
           </ul>
