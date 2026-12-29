@@ -5,7 +5,7 @@
 // Configuración central: cambia aquí tu número de WhatsApp (código de país + número)
 const SITE_CONFIG = {
   businessName: "Decoreventos Tommy",
-  whatsappNumber: "525512345678", // Ejemplo México (+52 55 1234 5678)
+  whatsappNumber: "526692392771", // México (+52 669 239 2771)
   storageKey: "decoreventos_tommy_reviews_v2",
   defaultGreeting: "¡Hola Decoreventos Tommy! Me gustaría cotizar un arco o guirnalda de globos para mi fiesta. ¿Tienen disponibilidad?"
 };
