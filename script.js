@@ -6,8 +6,8 @@
 const SITE_CONFIG = {
   businessName: "Decoreventos Tommy",
   whatsappNumber: "525512345678", // Ejemplo México (+52 55 1234 5678)
-  storageKey: "decoreventos_tommy_reviews_v1",
-  defaultGreeting: "¡Hola! Me gustaría cotizar una decoración para mi fiesta. ¿Tienen disponibilidad?"
+  storageKey: "decoreventos_tommy_reviews_v2",
+  defaultGreeting: "¡Hola Decoreventos Tommy! Me gustaría cotizar un arco o guirnalda de globos para mi fiesta. ¿Tienen disponibilidad?"
 };
 
 const STAR_LABELS = {
@@ -35,7 +35,7 @@ const INITIAL_REVIEWS = [
     name: "Carlos Mendoza",
     event: "Infantil",
     rating: 5,
-    comment: "Contratamos el paquete Fiesta Total con piñata artesanal y mesa de dulces para el cumple de mi hijo. Los colores se veían increíbles y todos los papás nos pidieron su contacto.",
+    comment: "Pedimos una guirnalda de globos orgánica para el cumple de mi hijo. Los colores resaltaban muchísimo y todos los papás nos pidieron su contacto.",
     date: "Hace 2 semanas",
     color: "#009E95"
   },
@@ -44,7 +44,7 @@ const INITIAL_REVIEWS = [
     name: "Sofía Ramírez",
     event: "Baby Shower",
     rating: 5,
-    comment: "Qué trato tan amable desde el primer mensaje por WhatsApp. Nos ayudaron a elegir la paleta perfecta y el backdrop con luces cálidas se robó la noche.",
+    comment: "Qué trato tan amable desde el primer mensaje por WhatsApp. Nos ayudaron a elegir la paleta perfecta y el arco de globos se robó todas las miradas.",
     date: "Hace 3 semanas",
     color: "#F46322"
   },
@@ -53,7 +53,7 @@ const INITIAL_REVIEWS = [
     name: "Diego Herrera",
     event: "Boda / XV",
     rating: 5,
-    comment: "Decoraron los XV años de mi hermana con un aro dorado lleno de flores y globos. Se notó muchísimo el cuidado en cada detalle y la calidad de los materiales.",
+    comment: "Decoraron los XV años de mi hermana con una guirnalda de globos increíble con tonos metálicos. Se notó muchísimo el cuidado en cada detalle.",
     date: "Hace 1 mes",
     color: "#3D2B63"
   },
@@ -62,7 +62,7 @@ const INITIAL_REVIEWS = [
     name: "Valeria Torres",
     event: "Cumpleaños",
     rating: 4,
-    comment: "Todo quedó hermoso y súper llamativo. La mesa de postres se veía de revista y la comunicación fue rapidísima. Sin duda volvemos a reservar.",
+    comment: "Todo quedó hermoso y súper llamativo. La combinación de tamaños en los globos se veía de revista y la comunicación fue rapidísima. Sin duda volvemos a cotizar.",
     date: "Hace 1 mes",
     color: "#D98A00"
   },
@@ -71,7 +71,7 @@ const INITIAL_REVIEWS = [
     name: "Andrea Sánchez",
     event: "Infantil",
     rating: 5,
-    comment: "La fiesta de cumpleaños de mi niña parecía sacada de un cuento. Los abanicos de papel y el papel picado le dieron una alegría increíble al jardín.",
+    comment: "La entrada de la fiesta de mi niña quedó espectacular con el arco de globos orgánico. Duraron intactos todo el evento y lucieron hermosos en cada foto.",
     date: "Hace 2 meses",
     color: "#1A9E4C"
   }
