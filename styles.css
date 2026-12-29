@@ -221,6 +221,17 @@ p {
   background-color: var(--magenta-hover);
 }
 
+.btn-turquoise {
+  background-color: var(--turquoise);
+  color: #FFFFFF;
+  box-shadow: 0 10px 24px rgba(0, 158, 149, 0.28);
+}
+
+.btn-turquoise:hover {
+  background-color: #00827A;
+  box-shadow: 0 14px 28px rgba(0, 158, 149, 0.36);
+}
+
 .btn-outline {
   background-color: #FFFFFF;
   color: var(--ink);
@@ -734,6 +745,245 @@ p {
   font-weight: 500;
   color: var(--ink-muted);
   display: block;
+}
+
+/* ==========================================================================
+   Diseñador IA de Arcos y Guirnaldas
+   ========================================================================== */
+.ai-studio {
+  display: grid;
+  grid-template-columns: 0.96fr 1.14fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.ai-controls,
+.ai-preview-panel {
+  background: #FFFFFF;
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  box-shadow: var(--shadow-md);
+}
+
+.ai-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.prompt-chips-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.chips-label {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.prompt-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.prompt-chip {
+  border: 1.5px solid rgba(30, 21, 51, 0.14);
+  background: var(--bg-soft);
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 7px 13px;
+  border-radius: var(--radius-full);
+  transition: all 0.18s ease;
+}
+
+.prompt-chip:hover {
+  background: var(--magenta);
+  border-color: var(--magenta);
+  color: #FFFFFF;
+  transform: translateY(-1px);
+}
+
+.ai-options-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.ai-extras {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-cream);
+  border: 1px solid var(--border-subtle);
+}
+
+.extra-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.extra-toggle input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--magenta);
+  cursor: pointer;
+}
+
+.ai-control-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.ai-control-buttons .btn-magenta {
+  flex: 1;
+}
+
+.ai-honest-note {
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+  line-height: 1.45;
+}
+
+.ai-preview-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.ai-canvas-wrap {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: #FFF9EE;
+  border: 1px solid rgba(30, 21, 51, 0.08);
+  aspect-ratio: 800 / 560;
+}
+
+.ai-canvas-wrap svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.palette-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.palette-label {
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.palette-swatches {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+}
+
+.swatch-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px 5px 6px;
+  border-radius: var(--radius-full);
+  background: var(--bg-cream);
+  border: 1px solid rgba(30, 21, 51, 0.14);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.swatch-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 1px solid rgba(30, 21, 51, 0.18);
+  flex-shrink: 0;
+}
+
+.swatch-remove {
+  border: none;
+  background: none;
+  padding: 0 2px;
+  font-size: 0.95rem;
+  line-height: 1;
+  color: var(--ink-muted);
+}
+
+.swatch-remove:hover {
+  color: var(--magenta);
+}
+
+.add-color-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: var(--radius-full);
+  border: 1.5px dashed rgba(30, 21, 51, 0.28);
+  background: #FFFFFF;
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ink);
+  cursor: pointer;
+  transition: border-color 0.18s ease, color 0.18s ease;
+}
+
+.add-color-btn:hover {
+  border-color: var(--magenta);
+  color: var(--magenta);
+}
+
+.add-color-btn input[type="color"] {
+  width: 18px;
+  height: 18px;
+  border: none;
+  padding: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.ai-summary {
+  background: var(--bg-soft);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+  font-size: 0.93rem;
+  color: var(--ink);
+  line-height: 1.5;
+}
+
+.ai-summary strong {
+  color: var(--magenta);
+}
+
+.ai-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.ai-actions .btn-whatsapp {
+  flex: 1;
 }
 
 /* ==========================================================================
@@ -1481,7 +1731,8 @@ p {
   }
 
   .services-grid,
-  .service-featured {
+  .service-featured,
+  .ai-studio {
     grid-template-columns: 1fr;
   }
 
@@ -1543,8 +1794,19 @@ p {
   }
 
   .hero-buttons .btn,
-  .service-actions .btn {
+  .service-actions .btn,
+  .ai-control-buttons .btn,
+  .ai-actions .btn {
     width: 100%;
+  }
+
+  .ai-controls,
+  .ai-preview-panel {
+    padding: 20px 18px;
+  }
+
+  .ai-options-grid {
+    grid-template-columns: 1fr;
   }
 
   .service-featured .service-body {
